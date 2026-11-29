@@ -234,7 +234,7 @@
     "description": "AI カルテで診察音声からSOAP形式の下書きを作り、電子カルテへの転記につなげる流れを院長向けに解説します。メモを打ち直す二度手間や転記ミスを防ぐ考え方と、日々の運用のコツをわかりやすくまとめました。",
     "status": "published",
     "publish_date": "2026-11-29",
-    "gbp_posted": false,
+    "gbp_posted": true,
     "source_refs": [
       "https://mjs.main.jp/karustep-LP/"
     ]
