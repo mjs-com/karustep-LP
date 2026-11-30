@@ -269,7 +269,7 @@
       "音声認識"
     ],
     "description": "AI カルテは、診察音声の文字起こしとAI要約でカルテの下書きを作る仕組みです。内科や心療内科など対話の多い診療で活きやすい理由と、処置中心の場面での工夫、向き・不向きを診療スタイルで考える視点を解説します。",
-    "status": "queued",
+    "status": "published",
     "publish_date": "2026-12-01",
     "gbp_posted": false,
     "source_refs": [
