@@ -289,7 +289,7 @@
     "description": "AI カルテ導入時に欠かせない患者さんへの説明と同意、診察音声を扱うときの配慮をわかりやすく解説。説明内容の例や院内ルールの共有、フットスイッチで録音を止めやすい運用の考え方も紹介します。",
     "status": "published",
     "publish_date": "2026-12-02",
-    "gbp_posted": false,
+    "gbp_posted": true,
     "source_refs": [
       "https://mjs.main.jp/karustep-LP/"
     ]
