@@ -308,7 +308,7 @@
     "description": "診察中のカルテ入力で患者さんとの対話に集中しにくいと感じていませんか。診察と記録を分ける働き方と、AI カルテ作成支援ツール「カルステップ」の特徴を、ITが苦手な院長先生にもわかりやすく解説します。",
     "status": "published",
     "publish_date": "2026-12-03",
-    "gbp_posted": false,
+    "gbp_posted": true,
     "source_refs": [
       "https://mjs.main.jp/karustep-LP/"
     ]
