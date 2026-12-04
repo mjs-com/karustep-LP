@@ -326,7 +326,7 @@
     "description": "電子カルテへの転記ミスは、手書きメモや別画面の文章を打ち直す工程で起こりがちです。AI カルテの下書きを土台に確認・修正する進め方と、医師による最終確認のコツ、支援ツール「カルステップ」の特徴をわかりやすく紹介します。",
     "status": "published",
     "publish_date": "2026-12-04",
-    "gbp_posted": false,
+    "gbp_posted": true,
     "source_refs": [
       "https://mjs.main.jp/karustep-LP/"
     ]
