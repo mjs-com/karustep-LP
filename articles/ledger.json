@@ -344,7 +344,7 @@
     "description": "AI カルテの費用対効果は、金額だけでなくカルテ作成の手間の減り方なども含めて考えることが大切です。初期費用・保守・AI使用料の見方、補助金を検討するときの注意点、無料トライアルの使い方を院長向けに解説します。",
     "status": "published",
     "publish_date": "2026-12-05",
-    "gbp_posted": false,
+    "gbp_posted": true,
     "source_refs": [
       "https://mjs.main.jp/karustep-LP/"
     ]
