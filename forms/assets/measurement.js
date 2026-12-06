@@ -22,10 +22,22 @@ export function attribution() {
     if (value && value.length <= 200 && /^[a-zA-Z0-9_./~+\-=:%]+$/.test(value)) campaign[key] = value;
   }
   try { sessionStorage.setItem('ks.acquisition', JSON.stringify(campaign)); } catch { /* Receipt remains available in memory. */ }
-  const entry = url.searchParams.get('entry') || 'unknown';
+  const urlEntry = url.searchParams.get('entry') || '';
+  const urlArticle = /^[a-z0-9-]{1,80}$/.test(url.searchParams.get('article') || '') ? url.searchParams.get('article') : '';
+  let storedEntry = {};
+  try { storedEntry = JSON.parse(sessionStorage.getItem('ks.entry') || '{}'); } catch { /* Storage may be unavailable. */ }
+  let entry = urlEntry;
+  let articleKey = urlArticle;
+  if (entries[entry] && entry === 'article_end' && articleKey) {
+    // Remember the article landing for the rest of the session; internal pages carry no entry parameters.
+    try { sessionStorage.setItem('ks.entry', JSON.stringify({ entry, article_key: articleKey })); } catch { /* Storage may be unavailable. */ }
+  } else if (storedEntry.entry === 'article_end' && /^[a-z0-9-]{1,80}$/.test(storedEntry.article_key || '')) {
+    entry = 'article_end';
+    articleKey = storedEntry.article_key;
+  }
   const [entry_page_key, cta_placement] = entries[entry] || ['external', 'unknown'];
   let referrer_host = '';
   try { referrer_host = new URL(document.referrer).hostname; } catch { /* Direct entry. */ }
   return { ...campaign, entry: entries[entry] ? entry : 'unknown', entry_page_key, cta_placement,
-    article_key: /^[a-z0-9-]{1,80}$/.test(url.searchParams.get('article') || '') ? url.searchParams.get('article') : 'none', referrer_host };
+    article_key: articleKey || 'none', referrer_host };
 }
