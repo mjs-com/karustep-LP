@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>音声入力で医療用語が間違って変換されるのはなぜ？よくある誤認識と直し方｜カルステップ</title>
+<meta name="description" content="音声入力で医療用語が誤変換される主な原因は、同音異義語や専門用語の多さ、話し方や周囲の環境にあります。音声認識の仕組みと誤認識が起きやすい場面、補正辞書の活用や下書き確認のコツなど、実務で役立つ直し方を解説します。">
+<link rel="canonical" href="https://mjs.main.jp/karustep-LP/articles/iryou-yougo-goninshiki-20261210.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/articles.css">
+<!-- Google Tag Manager -->
+        <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-TFX9WK2F');</script>
+        <!-- End Google Tag Manager -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "音声入力で医療用語が間違って変換されるのはなぜ？よくある誤認識と直し方", "datePublished": "2026-12-10", "author": {"@type": "Organization", "name": "合同会社MJSカンパニー"}, "publisher": {"@type": "Organization", "name": "合同会社MJSカンパニー"}, "description": "音声入力で医療用語が誤変換される主な原因は、同音異義語や専門用語の多さ、話し方や周囲の環境にあります。音声認識の仕組みと誤認識が起きやすい場面、補正辞書の活用や下書き確認のコツなど、実務で役立つ直し方を解説します。", "mainEntityOfPage": "https://mjs.main.jp/karustep-LP/articles/iryou-yougo-goninshiki-20261210.html"}</script>
+</head><body><!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TFX9WK2F"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+<header><a href="/karustep-LP/">カルステップ</a></header><main>
+<nav aria-label="パンくず"><a href="/karustep-LP/">カルステップLP</a> ＞ <a href="/karustep-LP/articles/">医療DX関連記事</a> ＞ 音声入力で医療用語が間違って変換されるのはなぜ？よくある誤認識と直し方</nav>
+<article><h1>音声入力で医療用語が間違って変換されるのはなぜ？よくある誤認識と直し方</h1><p class="meta"><time datetime="2026-12-10">2026-12-10</time> · AIカルテ基礎知識</p>
+<p>音声入力で医療用語が間違って変換される主な原因は2つあります。1つは、医療用語に同音異義語や日常ではあまり使わない専門用語が多いことです。もう1つは、早口や小声、周囲の雑音といった話すときの条件です。誤認識は音声入力の仕組み上起こりうるものなので、事前の準備と確認の工夫で減らしていくのが現実的です。本記事では、AI カルテの導入を検討されている先生に向けて、誤認識の原因と直し方をわかりやすく解説します。</p>
+<h2>音声認識の仕組みと、医療用語が誤認識されやすい理由</h2>
+<p>音声認識とは、人の声をコンピューターが聞き分けて文字にする技術です。AI カルテでは、この技術を使って診察音声を文字起こしします。そのうえで、AI要約によってカルテに使える形へ整えていきます。</p>
+<p>音声認識にとって、似た響きの言葉や、日常会話ではあまり使われない専門用語は、聞き分けが難しい部類に入ります。医療用語はこの両方に当てはまることが多いため、一般的な会話に比べて誤変換が起きやすくなります。</p>
+<h2>診察音声で誤認識が起きやすい3つの場面</h2>
+<p><strong>1. 薬剤名や病名を話すとき</strong></p>
+<p>医療用語には同じ読みで意味の異なる言葉が多くあります。薬剤名や病名は一文字違うだけで別のものを指すことがあるため、特に注意が必要です。</p>
+<p><strong>2. 数値を話すとき</strong></p>
+<p>投与量や服用回数などの数値は、一桁違うだけで意味が大きく変わります。聞き間違いが起きても文章としては自然に読めてしまうため、見落としやすい部分です。</p>
+<p><strong>3. 話し方や周囲の環境が整っていないとき</strong></p>
+<p>早口や小声、周囲の物音、マイクから離れた位置での発話も、誤変換の原因になることがあります。</p>
+<h2>音声入力の誤認識を減らす直し方</h2>
+<p><strong>よく使う固有名詞は補正辞書に登録しておく</strong></p>
+<p>院内で頻繁に処方する薬剤名や、よく使う病名・検査名などは、あらかじめ辞書に登録しておくと誤変換を減らしやすくなります。毎回同じ言葉が誤って変換される場合は、その都度登録していくのが効率的です。</p>
+<p><strong>下書きの確認では薬剤名と数値を重点的に見直す</strong></p>
+<p>全文を同じ熱量で読み返すのは負担が大きいものです。確認のときは、まず薬剤名と数値（量・回数・日数など）に絞って目を通すと、限られた時間でも重要な誤りに気づきやすくなります。</p>
+<p><strong>話す環境を整える</strong></p>
+<p>マイクとの距離を一定に保つことや、要点はやや区切ってはっきり話すことも、誤認識の予防につながります。</p>
+<h2>カルステップで医療用語の誤認識に備える</h2>
+<p>「カルステップ」は、合同会社MJSカンパニーが提供するAI カルテ作成支援ツールです。現役医師が開発しました。診察音声の文字起こしからAI要約、SOAP形式への整理、電子カルテへの転記までを支援します。操作はフットスイッチで行い、足で踏むだけで診察中の音声を自動で記録できます。</p>
+<p>医療用語の誤認識への備えとして、カルステップには「補正辞書」が用意されています。また、プロンプトのカスタマイズもでき、クリニックの診療スタイルに合わせた運用が可能です。</p>
+<p>なお、AIが作成するのはあくまで下書きです。最終的な確認と確定は医師が行います。特に薬剤名や数値は丁寧に見直し、音声入力の便利さと正確なカルテ記載を両立させていきましょう。</p>
+
+</article>
+<aside class="related"><h2>関連記事</h2><ul><li><a href="mukishinryoka-20261201.html">AI カルテが向いている診療科とは？診察音声の要約が活きる場面</a></li><li><a href="onsei-ninshiki-yoyaku-20261126.html">AI カルテの音声認識はここまで進化｜診察音声を要約する仕組み</a></li></ul></aside>
+<aside class="cta"><a href="https://mjs.main.jp/karustep-LP/?entry=article_end&article=iryou-yougo-goninshiki-20261210">カルステップについて詳しく見る</a></aside>
+</main><footer><a href="/karustep-LP/articles/">記事一覧へ</a></footer></body></html>
