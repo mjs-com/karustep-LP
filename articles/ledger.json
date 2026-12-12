@@ -398,7 +398,7 @@
     ],
     "description": "電子カルテがない紙カルテの医院でも、AI カルテの音声入力は活用できます。診察音声から作ったAI要約を印刷して紙カルテに貼る運用の流れと、現場で迷わないための確認や貼り方のコツをわかりやすく解説します。",
     "publish_date": "2026-12-12",
-    "gbp_posted": false,
+    "gbp_posted": true,
     "source_refs": [],
     "status": "published"
   },
