@@ -451,7 +451,7 @@
     ],
     "description": "AI カルテの音声入力は、診療科の名前より「対話が多いかどうか」で活き方が変わります。診察音声の文字起こしとAI要約の仕組みから、対話中心と処置中心の診療での使い分けと、自院に合うかを判断する視点を解説します。",
     "publish_date": "2026-12-18",
-    "gbp_posted": false,
+    "gbp_posted": true,
     "source_refs": [],
     "status": "published"
   },
