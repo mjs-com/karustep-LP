@@ -454,5 +454,109 @@
   "gbp_posted": true,
   "source_refs": [],
   "status": "published"
+ },
+ {
+  "slug": "shinsatsushitsu-souon-20261223",
+  "title": "診察室がうるさいと音声入力は使えない？マイクと録音環境の整え方",
+  "category": "ai-karte-basics",
+  "main_keyword": "音声入力",
+  "cluster": [
+   "AI カルテ",
+   "診察音声",
+   "AI要約",
+   "文字起こし",
+   "音声認識"
+  ],
+  "description": "診察室の空調音やドアの開閉音、待合室の声があっても音声入力は使えるのでしょうか。音声認識の聞き取りが録音環境に左右される理由と、マイクの置き方や診察前の試し録音など、すぐにできる整え方を解説します。",
+  "publish_date": "2026-12-23",
+  "gbp_posted": false,
+  "source_refs": [],
+  "status": "queued"
+ },
+ {
+  "slug": "shitagaki-kakunin-jikan-20261225",
+  "title": "カルテの下書きを確認するのにどれくらい時間がかかる？ゼロから書く場合との違い",
+  "category": "efficiency",
+  "main_keyword": "下書き",
+  "cluster": [
+   "AI カルテ",
+   "カルテ入力",
+   "診療効率化",
+   "残業",
+   "医療DX"
+  ],
+  "description": "カルテの下書き確認にかかる時間は、内容によって変わるため一律には言えません。ゼロから書く場合と作業の中身がどう違うか、見落としを防ぐ確認の順番、AI カルテの役割を、院長向けにわかりやすく解説します。",
+  "publish_date": "2026-12-25",
+  "gbp_posted": false,
+  "source_refs": [],
+  "status": "queued"
+ },
+ {
+  "slug": "houmon-shinryou-kiroku-20261227",
+  "title": "訪問診療（在宅）の記録はどうする？院外でのカルテ作成の進め方",
+  "category": "ehr-linkage",
+  "main_keyword": "訪問診療",
+  "cluster": [
+   "AI カルテ",
+   "電子カルテ",
+   "転記",
+   "SOAP"
+  ],
+  "description": "訪問診療（在宅）では訪問先でメモを取り、帰院後にカルテへまとめる進め方が一般的です。時間がたつほど思い出す負担が増えるため、訪問の区切りごとに要点を残す工夫や院外での注意点、AI カルテの活用までわかりやすく解説します。",
+  "publish_date": "2026-12-27",
+  "gbp_posted": false,
+  "source_refs": [],
+  "status": "queued"
+ },
+ {
+  "slug": "hougen-hayakuchi-seido-20261229",
+  "title": "方言や早口でも音声入力は聞き取れる？話し方で変わる精度と工夫",
+  "category": "ai-karte-basics",
+  "main_keyword": "音声入力",
+  "cluster": [
+   "AI カルテ",
+   "診察音声",
+   "AI要約",
+   "文字起こし",
+   "音声認識"
+  ],
+  "description": "方言や早口は音声入力の聞き取りに影響することがあります。ただ、診察の会話は文脈で補われやすく、話し方の工夫や補正辞書で対応できる部分も大きいです。音声認識と話し方の関係や、誤変換を減らすコツを院長向けにわかりやすく解説します。",
+  "publish_date": "2026-12-29",
+  "gbp_posted": false,
+  "source_refs": [],
+  "status": "queued"
+ },
+ {
+  "slug": "onsei-data-security-20270102",
+  "title": "診察音声のデータはどこでどう扱われる？導入前に確認したいセキュリティの要点",
+  "category": "operations",
+  "main_keyword": "診察音声",
+  "cluster": [
+   "AI カルテ",
+   "音声認識",
+   "セキュリティ"
+  ],
+  "description": "AI カルテの導入前に確認したい診察音声データの扱い方とセキュリティの要点を、院長向けにわかりやすく解説します。処理する場所、送信先、暗号化、AIの学習への利用、3省2ガイドライン、契約先の見方と、カルステップでの扱いを紹介します。",
+  "publish_date": "2027-01-02",
+  "gbp_posted": false,
+  "source_refs": [],
+  "status": "queued"
+ },
+ {
+  "slug": "mac-taiou-kankyo-20270104",
+  "title": "AIカルテはMacでも使える？対応環境を確認するポイント",
+  "category": "operations",
+  "main_keyword": "Mac",
+  "cluster": [
+   "AI カルテ",
+   "フットスイッチ",
+   "音声認識",
+   "診察音声"
+  ],
+  "description": "カルステップはmacOS 13 Ventura以降のMacで利用でき、Appleシリコン・Intelのどちらにも対応しています。AI カルテをMacで使う前に確認したいOSのバージョン、USB機器、電子カルテ側の環境、試し方を解説します。",
+  "publish_date": "2027-01-04",
+  "gbp_posted": false,
+  "source_refs": [],
+  "status": "queued"
  }
 ]
