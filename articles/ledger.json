@@ -469,7 +469,7 @@
     ],
     "description": "診察室の空調音やドアの開閉音、待合室の声があっても音声入力は使えるのでしょうか。音声認識の聞き取りが録音環境に左右される理由と、マイクの置き方や診察前の試し録音など、すぐにできる整え方を解説します。",
     "publish_date": "2026-12-23",
-    "gbp_posted": false,
+    "gbp_posted": true,
     "source_refs": [],
     "status": "published"
   },
