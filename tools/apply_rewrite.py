@@ -11,6 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
+ET.register_namespace("", "http://www.sitemaps.org/schemas/sitemap/0.9")
 
 STUB = """<!DOCTYPE html>
 <html lang="ja">
