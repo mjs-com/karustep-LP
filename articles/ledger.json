@@ -468,7 +468,7 @@
     ],
     "description": "カルテの下書き確認にかかる時間は、内容によって変わるため一律には言えません。ゼロから書く場合と作業の中身がどう違うか、見落としを防ぐ確認の順番、AI カルテの役割を、院長向けにわかりやすく解説します。",
     "publish_date": "2026-12-25",
-    "gbp_posted": false,
+    "gbp_posted": true,
     "source_refs": [],
     "status": "published"
   },
