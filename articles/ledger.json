@@ -1,786 +1,768 @@
 [
-  {
-    "slug": "ai-karte-vs-mojiokoshi-20261117",
-    "title": "文字起こしとAIカルテは何が違う？診察音声がカルテになるまでの違い",
-    "category": "ai-karte-basics",
-    "main_keyword": "AI カルテ",
-    "cluster": [
-      "診察音声",
-      "AI要約",
-      "文字起こし",
-      "音声認識"
-    ],
-    "description": "文字起こしは診察音声を会話の記録としてテキストにする技術で、AI カルテはAI要約などでカルテの形に整えるところまで支援する仕組みです。音声認識の役割から電子カルテへの反映まで、両者の違いを分かりやすく解説します。",
-    "status": "published",
-    "publish_date": "2026-11-17",
-    "gbp_posted": true,
-    "source_refs": [
-      "https://mjs.main.jp/karustep-LP/"
-    ]
-  },
-  {
-    "slug": "soap-ai-yakuwari-20261119",
-    "title": "AIシュライバーとは？SOAP形式の下書きを作る仕組みと医師の役割",
-    "category": "ehr-linkage",
-    "main_keyword": "AIシュライバー",
-    "cluster": [
-      "AI カルテ",
-      "電子カルテ",
-      "転記",
-      "SOAP"
-    ],
-    "description": "AIシュライバーとは、診察の記録作成を支援するAIの総称です。文字起こしやAI要約など4つの役割、SOAP形式の基本、下書きが電子カルテへ転記されるまでの流れ、記録を確定する医師の役割をわかりやすく解説します。",
-    "status": "published",
-    "publish_date": "2026-11-19",
-    "gbp_posted": true,
-    "source_refs": [
-      "https://mjs.main.jp/karustep-LP/"
-    ]
-  },
-  {
-    "slug": "dounyu-mae-seiri-20261120",
-    "title": "AI カルテ導入前に整理したい5つのポイント｜作業の流れと診察室の環境づくり",
-    "category": "operations",
-    "main_keyword": "AI カルテ",
-    "cluster": [
-      "フットスイッチ",
-      "音声認識",
-      "診察音声"
-    ],
-    "description": "AI カルテの導入を検討しているクリニックの院長向けに、事前に整理しておきたいカルテ作成の流れ、診察室の録音環境、端末とOS、電子カルテの種類、スタッフとの役割分担の5つの観点を、わかりやすく解説します。",
-    "status": "published",
-    "publish_date": "2026-11-20",
-    "gbp_posted": true,
-    "source_refs": [
-      "https://mjs.main.jp/karustep-LP/"
-    ]
-  },
-  {
-    "slug": "dounyu-checklist-20261121",
-    "title": "AI カルテ導入前チェックリスト｜院長が確認したいポイント",
-    "category": "operations",
-    "main_keyword": "AI カルテ",
-    "cluster": [
-      "フットスイッチ",
-      "音声認識",
-      "診察音声"
-    ],
-    "description": "AI カルテの導入を検討しているクリニック院長向けに、使用端末やOS、電子カルテとの連携、診察音声を拾うマイク環境、トライアルで確認したい項目など、導入前に押さえておきたいチェックポイントを箇条書きで整理しました。",
-    "status": "published",
-    "publish_date": "2026-11-21",
-    "gbp_posted": true,
-    "source_refs": [
-      "https://mjs.main.jp/karustep-LP/"
-    ]
-  },
-  {
-    "slug": "karte-nyuryoku-futan-20261122",
-    "title": "カルテ入力の負担はどこから来る？診察後の記録作業を減らす考え方",
-    "category": "efficiency",
-    "main_keyword": "カルテ入力",
-    "cluster": [
-      "AI カルテ",
-      "診療効率化",
-      "残業",
-      "医療DX"
-    ],
-    "description": "カルテ入力の負担は、診察中に対話と入力を同時に行うことと、診察後に思い出しながら書くことから生まれます。診察と記録を分けて考える進め方と、AI カルテを活用した診療効率化の考え方を解説します。",
-    "status": "published",
-    "publish_date": "2026-11-22",
-    "gbp_posted": true,
-    "source_refs": [
-      "https://mjs.main.jp/karustep-LP/"
-    ]
-  },
-  {
-    "slug": "karte-zangyo-20261123",
-    "title": "カルテの残業はなぜ起きる？診察後の記録作業を減らす考え方",
-    "category": "efficiency",
-    "main_keyword": "残業",
-    "cluster": [
-      "AI カルテ",
-      "カルテ入力",
-      "診療効率化",
-      "医療DX"
-    ],
-    "description": "カルテの残業はなぜ起きるのでしょうか。原因の一つは、診察後にまとめて行うカルテ入力の進め方です。AI カルテを使って「下書きを確認して直す」作業に切り替える考え方と、運用で検討したい点を院長向けに解説します。",
-    "status": "published",
-    "publish_date": "2026-11-23",
-    "gbp_posted": true,
-    "source_refs": [
-      "https://mjs.main.jp/karustep-LP/"
-    ]
-  },
-  {
-    "slug": "denshi-karte-renkei-20261124",
-    "title": "AI カルテと電子カルテの連携｜転記の手間を減らす仕組み",
-    "category": "ehr-linkage",
-    "main_keyword": "AI カルテ",
-    "cluster": [
-      "電子カルテ",
-      "転記",
-      "SOAP"
-    ],
-    "description": "AI カルテは電子カルテの代わりではなく、診察音声から作った下書きを電子カルテへ転記する工程を支援する仕組みです。連携の考え方や相性の良い環境、SOAP形式への整理について、ITが苦手な院長先生にもわかるように解説します。",
-    "status": "published",
-    "publish_date": "2026-11-24",
-    "gbp_posted": true,
-    "source_refs": [
-      "https://mjs.main.jp/karustep-LP/"
-    ]
-  },
-  {
-    "slug": "karte-hiyou-naibun-20261125",
-    "title": "音声でカルテを作る仕組みの費用はいくらかかる？初期費用と月額の内訳",
-    "category": "cost-subsidy",
-    "main_keyword": "初期費用",
-    "cluster": [
-      "AI カルテ",
-      "保守",
-      "AI使用料"
-    ],
-    "description": "AI カルテの費用は、導入時の初期費用と、毎月の保守費用・AI使用料に分けると全体像がつかめます。カルステップの料金を例に、それぞれの費用の意味と金額の目安を、ITに詳しくない院長先生にもわかるように解説します。",
-    "status": "published",
-    "publish_date": "2026-11-25",
-    "gbp_posted": true,
-    "source_refs": [
-      "https://mjs.main.jp/karustep-LP/"
-    ]
-  },
-  {
-    "slug": "onsei-ninshiki-yoyaku-20261126",
-    "title": "診察の音声はどこまで正確に文字になる？音声認識とAI要約の役割分担",
-    "category": "ai-karte-basics",
-    "main_keyword": "音声認識",
-    "cluster": [
-      "AI カルテ",
-      "診察音声",
-      "AI要約",
-      "文字起こし"
-    ],
-    "description": "診察の音声はどこまで正確に文字になるのでしょうか。文字の正確さは音声認識が、カルテとしての使いやすさはAI要約が担います。AI カルテの仕組みと2つの役割分担、医師が確認すべき点をわかりやすく解説します。",
-    "status": "published",
-    "publish_date": "2026-11-26",
-    "gbp_posted": true,
-    "source_refs": [
-      "https://mjs.main.jp/karustep-LP/"
-    ]
-  },
-  {
-    "slug": "muryo-trial-nagare-20261127",
-    "title": "無料トライアルでは何を確認すればいい？1週間で見たいポイント",
-    "category": "operations",
-    "main_keyword": "無料トライアル",
-    "cluster": [
-      "AI カルテ",
-      "フットスイッチ",
-      "音声認識",
-      "診察音声"
-    ],
-    "description": "カルステップの1週間の無料トライアルで確認したいのは、診察音声の聞き取り、AI要約の下書きの読みやすさ、フットスイッチの操作、電子カルテへの転記の手間の4点です。試し方の流れと各ポイントの見方を院長向けにわかりやすく解説します。",
-    "status": "published",
-    "publish_date": "2026-11-27",
-    "gbp_posted": true,
-    "source_refs": [
-      "https://mjs.main.jp/karustep-LP/"
-    ]
-  },
-  {
-    "slug": "iryo-dx-kouritsuka-20261128",
-    "title": "医療DXとAI カルテ｜小規模クリニックの診療効率化の進め方",
-    "category": "efficiency",
-    "main_keyword": "AI カルテ",
-    "cluster": [
-      "カルテ入力",
-      "診療効率化",
-      "残業",
-      "医療DX"
-    ],
-    "description": "AI カルテは、診察音声からカルテの下書きを作り、記録作成を支援する仕組みです。医療DXの考え方をふまえ、少人数で運営する小規模クリニックがカルテ入力などの負担を見直し、診療効率化を少しずつ進める方法を解説します。",
-    "status": "published",
-    "publish_date": "2026-11-28",
-    "gbp_posted": true,
-    "source_refs": [
-      "https://mjs.main.jp/karustep-LP/"
-    ]
-  },
-  {
-    "slug": "soap-tenki-nidodegima-20261129",
-    "title": "AI カルテのSOAP要約と電子カルテ転記｜二度手間を防ぐコツ",
-    "category": "ehr-linkage",
-    "main_keyword": "AI カルテ",
-    "cluster": [
-      "電子カルテ",
-      "転記",
-      "SOAP"
-    ],
-    "description": "AI カルテで診察音声からSOAP形式の下書きを作り、電子カルテへの転記につなげる流れを院長向けに解説します。メモを打ち直す二度手間や転記ミスを防ぐ考え方と、日々の運用のコツをわかりやすくまとめました。",
-    "status": "published",
-    "publish_date": "2026-11-29",
-    "gbp_posted": true,
-    "source_refs": [
-      "https://mjs.main.jp/karustep-LP/"
-    ]
-  },
-  {
-    "slug": "hojokin-kihon-20261130",
-    "title": "AI カルテ導入と補助金の基礎知識｜医療DX関連の支援策を確認するポイント",
-    "category": "cost-subsidy",
-    "main_keyword": "AI カルテ",
-    "cluster": [
-      "初期費用",
-      "保守",
-      "補助金"
-    ],
-    "description": "AI カルテの導入を検討しているクリニックの院長向けに、初期費用や保守の範囲を確認するときに一緒に知っておきたい医療DX関連の補助金の基礎知識と、公募要領で確認するポイント、検討時の注意点をわかりやすく解説します。",
-    "status": "published",
-    "publish_date": "2026-11-30",
-    "gbp_posted": true,
-    "source_refs": [
-      "https://mjs.main.jp/karustep-LP/"
-    ]
-  },
-  {
-    "slug": "mukishinryoka-20261201",
-    "title": "AI カルテが向いている診療科とは？診察音声の要約が活きる場面",
-    "category": "ai-karte-basics",
-    "main_keyword": "AI カルテ",
-    "cluster": [
-      "診察音声",
-      "AI要約",
-      "文字起こし",
-      "音声認識"
-    ],
-    "description": "AI カルテは、診察音声の文字起こしとAI要約でカルテの下書きを作る仕組みです。内科や心療内科など対話の多い診療で活きやすい理由と、処置中心の場面での工夫、向き・不向きを診療スタイルで考える視点を解説します。",
-    "status": "published",
-    "publish_date": "2026-12-01",
-    "gbp_posted": true,
-    "source_refs": [
-      "https://mjs.main.jp/karustep-LP/"
-    ]
-  },
-  {
-    "slug": "kanja-doui-hairyo-20261202",
-    "title": "AI カルテ導入時の患者説明と同意｜診察音声を扱うときの配慮",
-    "category": "operations",
-    "main_keyword": "AI カルテ",
-    "cluster": [
-      "フットスイッチ",
-      "音声認識",
-      "診察音声"
-    ],
-    "description": "AI カルテ導入時に欠かせない患者さんへの説明と同意、診察音声を扱うときの配慮をわかりやすく解説。説明内容の例や院内ルールの共有、フットスイッチで録音を止めやすい運用の考え方も紹介します。",
-    "status": "published",
-    "publish_date": "2026-12-02",
-    "gbp_posted": true,
-    "source_refs": [
-      "https://mjs.main.jp/karustep-LP/"
-    ]
-  },
-  {
-    "slug": "tenki-miss-20261204",
-    "title": "電子カルテの転記ミスはなぜ起きる？下書きを使った防ぎ方",
-    "category": "ehr-linkage",
-    "main_keyword": "転記ミス",
-    "cluster": [
-      "AI カルテ",
-      "電子カルテ",
-      "転記",
-      "SOAP"
-    ],
-    "description": "電子カルテの転記ミスは、注意力不足だけでなく、打ち直しの工程そのものから生まれます。転記ミスが起きる理由と、AI カルテの下書きを土台に転記の工程を減らす方法、数値と固有名詞を重点的に見直す確認のコツを解説します。",
-    "status": "published",
-    "publish_date": "2026-12-04",
-    "gbp_posted": true,
-    "source_refs": [
-      "https://mjs.main.jp/karustep-LP/"
-    ]
-  },
-  {
-    "slug": "hiyo-taikoka-20261205",
-    "title": "AI カルテの費用対効果を考える｜保守とAI使用料の見方",
-    "category": "cost-subsidy",
-    "main_keyword": "AI カルテ",
-    "cluster": [
-      "初期費用",
-      "保守",
-      "補助金"
-    ],
-    "description": "AI カルテの費用対効果は、金額だけでなくカルテ作成の手間の減り方なども含めて考えることが大切です。初期費用・保守・AI使用料の見方、補助金を検討するときの注意点、無料トライアルの使い方を院長向けに解説します。",
-    "status": "published",
-    "publish_date": "2026-12-05",
-    "gbp_posted": true,
-    "source_refs": [
-      "https://mjs.main.jp/karustep-LP/"
-    ]
-  },
-  {
-    "slug": "karte-jikan-mieruka-20261208",
-    "title": "カルテ作成に1日どれくらい時間がかかっている？記録作業の見える化のしかた",
-    "category": "efficiency",
-    "main_keyword": "カルテ作成",
-    "cluster": [
-      "AI カルテ",
-      "カルテ入力",
-      "診療効率化",
-      "残業",
-      "医療DX"
-    ],
-    "description": "カルテ作成にかかる時間は、感覚だけでは把握しにくいものです。1週間の簡易メモで診察終了時刻とカルテ完了時刻を記録し、1件あたりの時間と残件数を数える見える化の方法と、AI カルテによる負担軽減の考え方を解説します。",
-    "publish_date": "2026-12-08",
-    "gbp_posted": true,
-    "source_refs": [],
-    "status": "published"
-  },
-  {
-    "slug": "iryou-yougo-goninshiki-20261210",
-    "title": "音声入力で医療用語が間違って変換されるのはなぜ？よくある誤認識と直し方",
-    "category": "ai-karte-basics",
-    "main_keyword": "音声入力",
-    "cluster": [
-      "AI カルテ",
-      "診察音声",
-      "AI要約",
-      "文字起こし",
-      "音声認識"
-    ],
-    "description": "音声入力で医療用語が誤変換される主な原因は、同音異義語や専門用語の多さ、話し方や周囲の環境にあります。音声認識の仕組みと誤認識が起きやすい場面、補正辞書の活用や下書き確認のコツなど、実務で役立つ直し方を解説します。",
-    "publish_date": "2026-12-10",
-    "gbp_posted": true,
-    "source_refs": [],
-    "status": "published"
-  },
-  {
-    "slug": "kami-karte-onsei-20261212",
-    "title": "紙カルテの医院でも音声入力は使える？ラベル印刷という方法",
-    "category": "ehr-linkage",
-    "main_keyword": "紙カルテ",
-    "cluster": [
-      "AI カルテ",
-      "電子カルテ",
-      "転記",
-      "SOAP"
-    ],
-    "description": "電子カルテがない紙カルテの医院でも、AI カルテの音声入力は活用できます。診察音声から作ったAI要約を印刷して紙カルテに貼る運用の流れと、現場で迷わないための確認や貼り方のコツをわかりやすく解説します。",
-    "publish_date": "2026-12-12",
-    "gbp_posted": true,
-    "source_refs": [],
-    "status": "published"
-  },
-  {
-    "slug": "shinsatsu-ato-karte-20261214",
-    "title": "診察後にカルテが終わらないのはなぜ？記録が溜まる原因とその日のうちに終わらせる工夫",
-    "category": "efficiency",
-    "main_keyword": "カルテ",
-    "cluster": [
-      "AI カルテ",
-      "カルテ入力",
-      "診療効率化",
-      "残業",
-      "医療DX"
-    ],
-    "description": "診察後にカルテが終わらない主な原因は、後回しにした記録が積み重なり、時間がたつほど思い出す負担が増えることです。記録が溜まる仕組みと、診察の区切りで下書きを確認するなど、その日のうちに終える進め方を解説します。",
-    "publish_date": "2026-12-14",
-    "gbp_posted": true,
-    "source_refs": [],
-    "status": "published"
-  },
-  {
-    "slug": "denshi-karte-onsei-tsuika-20261216",
-    "title": "電子カルテを買い替えずに音声入力だけ足せる？転記方式の仕組み",
-    "category": "ehr-linkage",
-    "main_keyword": "電子カルテ",
-    "cluster": [
-      "AI カルテ",
-      "転記",
-      "SOAP"
-    ],
-    "description": "電子カルテを買い替えずに音声入力を足せるのか、という疑問にお答えします。クリップボード経由の転記方式の仕組みと、AI カルテで下書きをつくる流れ、SOAP形式での整理、転記ミスを防ぐ運用のコツまで、院長先生向けにわかりやすく解説します。",
-    "publish_date": "2026-12-16",
-    "gbp_posted": true,
-    "source_refs": [],
-    "status": "published"
-  },
-  {
-    "slug": "onsei-seido-shinryouka-20261218",
-    "title": "音声入力の精度は診療科で違う？対話が多い診療と処置が多い診療での使い分け",
-    "category": "ai-karte-basics",
-    "main_keyword": "音声入力",
-    "cluster": [
-      "AI カルテ",
-      "診察音声",
-      "AI要約",
-      "文字起こし",
-      "音声認識"
-    ],
-    "description": "AI カルテの音声入力は、診療科の名前より「対話が多いかどうか」で活き方が変わります。診察音声の文字起こしとAI要約の仕組みから、対話中心と処置中心の診療での使い分けと、自院に合うかを判断する視点を解説します。",
-    "publish_date": "2026-12-18",
-    "gbp_posted": true,
-    "source_refs": [],
-    "status": "published"
-  },
-  {
-    "slug": "kiroku-tool-teichaku-20261220",
-    "title": "記録ツールをスタッフが使ってくれないのはなぜ？現場に定着させる進め方",
-    "category": "operations",
-    "main_keyword": "記録ツール",
-    "cluster": [
-      "AI カルテ",
-      "フットスイッチ",
-      "音声認識",
-      "診察音声"
-    ],
-    "description": "新しい記録ツールが現場に定着しない背景には、慣れたやり方への安心感、操作を覚える負担、導入目的が伝わっていないことがあります。小さく始める、手順を絞るなど、スタッフが無理なく使い続けるための進め方を解説します。",
-    "publish_date": "2026-12-20",
-    "gbp_posted": true,
-    "source_refs": [],
-    "status": "published"
-  },
-  {
-    "slug": "shinsatsushitsu-souon-20261223",
-    "title": "診察室がうるさいと音声入力は使えない？マイクと録音環境の整え方",
-    "category": "ai-karte-basics",
-    "main_keyword": "音声入力",
-    "cluster": [
-      "AI カルテ",
-      "診察音声",
-      "AI要約",
-      "文字起こし",
-      "音声認識"
-    ],
-    "description": "診察室の空調音やドアの開閉音、待合室の声があっても音声入力は使えるのでしょうか。音声認識の聞き取りが録音環境に左右される理由と、マイクの置き方や診察前の試し録音など、すぐにできる整え方を解説します。",
-    "publish_date": "2026-12-23",
-    "gbp_posted": true,
-    "source_refs": [],
-    "status": "published"
-  },
-  {
-    "slug": "shitagaki-kakunin-jikan-20261225",
-    "title": "カルテの下書きを確認するのにどれくらい時間がかかる？ゼロから書く場合との違い",
-    "category": "efficiency",
-    "main_keyword": "下書き",
-    "cluster": [
-      "AI カルテ",
-      "カルテ入力",
-      "診療効率化",
-      "残業",
-      "医療DX"
-    ],
-    "description": "カルテの下書き確認にかかる時間は、内容によって変わるため一律には言えません。ゼロから書く場合と作業の中身がどう違うか、見落としを防ぐ確認の順番、AI カルテの役割を、院長向けにわかりやすく解説します。",
-    "publish_date": "2026-12-25",
-    "gbp_posted": true,
-    "source_refs": [],
-    "status": "published"
-  },
-  {
-    "slug": "houmon-shinryou-kiroku-20261227",
-    "title": "訪問診療（在宅）の記録はどうする？院外でのカルテ作成の進め方",
-    "category": "ehr-linkage",
-    "main_keyword": "訪問診療",
-    "cluster": [
-      "AI カルテ",
-      "電子カルテ",
-      "転記",
-      "SOAP"
-    ],
-    "description": "訪問診療（在宅）では訪問先でメモを取り、帰院後にカルテへまとめる進め方が一般的です。時間がたつほど思い出す負担が増えるため、訪問の区切りごとに要点を残す工夫や院外での注意点、AI カルテの活用までわかりやすく解説します。",
-    "publish_date": "2026-12-27",
-    "gbp_posted": false,
-    "source_refs": [],
-    "status": "queued"
-  },
-  {
-    "slug": "hougen-hayakuchi-seido-20261229",
-    "title": "方言や早口でも音声入力は聞き取れる？話し方で変わる精度と工夫",
-    "category": "ai-karte-basics",
-    "main_keyword": "音声入力",
-    "cluster": [
-      "AI カルテ",
-      "診察音声",
-      "AI要約",
-      "文字起こし",
-      "音声認識"
-    ],
-    "description": "方言や早口は音声入力の聞き取りに影響することがあります。ただ、診察の会話は文脈で補われやすく、話し方の工夫や補正辞書で対応できる部分も大きいです。音声認識と話し方の関係や、誤変換を減らすコツを院長向けにわかりやすく解説します。",
-    "publish_date": "2026-12-29",
-    "gbp_posted": false,
-    "source_refs": [],
-    "status": "queued"
-  },
-  {
-    "slug": "onsei-data-security-20270102",
-    "title": "診察音声のデータはどこでどう扱われる？導入前に確認したいセキュリティの要点",
-    "category": "operations",
-    "main_keyword": "診察音声",
-    "cluster": [
-      "AI カルテ",
-      "音声認識",
-      "セキュリティ"
-    ],
-    "description": "AI カルテの導入前に確認したい診察音声データの扱い方とセキュリティの要点を、院長向けにわかりやすく解説します。処理する場所、送信先、暗号化、AIの学習への利用、3省2ガイドライン、契約先の見方と、カルステップでの扱いを紹介します。",
-    "publish_date": "2027-01-02",
-    "gbp_posted": false,
-    "source_refs": [],
-    "status": "queued"
-  },
-  {
-    "slug": "mac-taiou-kankyo-20270104",
-    "title": "AIカルテはMacでも使える？対応環境を確認するポイント",
-    "category": "operations",
-    "main_keyword": "Mac",
-    "cluster": [
-      "AI カルテ",
-      "フットスイッチ",
-      "音声認識",
-      "診察音声"
-    ],
-    "description": "カルステップはmacOS 13 Ventura以降のMacで利用でき、Appleシリコン・Intelのどちらにも対応しています。AI カルテをMacで使う前に確認したいOSのバージョン、USB機器、電子カルテ側の環境、試し方を解説します。",
-    "publish_date": "2027-01-04",
-    "gbp_posted": false,
-    "source_refs": [],
-    "status": "queued"
-  },
-  {
-    "slug": "shoshin-karte-jikan-20270106",
-    "title": "初診のカルテ作成に時間がかかるのはなぜ？情報量が多い診察の記録を進める考え方",
-    "category": "efficiency",
-    "main_keyword": "初診",
-    "cluster": [
-      "AI カルテ",
-      "カルテ入力",
-      "診療効率化",
-      "残業",
-      "医療DX"
-    ],
-    "description": "初診のカルテ作成に時間がかかるのは、聞き取る項目と残すべき情報が再診より多いためです。聞き取りの順番を院内の型として決める方法や、AI カルテで下書きを用意する進め方など、記録の負担を変える考え方を解説します。",
-    "publish_date": "2027-01-06",
-    "gbp_posted": false,
-    "source_refs": [],
-    "status": "queued"
-  },
-  {
-    "slug": "sumaho-onsei-karte-20270107",
-    "title": "スマホの音声入力でカルテは作れる？専用ツールとの違い",
-    "category": "ai-karte-basics",
-    "main_keyword": "音声入力",
-    "cluster": [
-      "AI カルテ",
-      "診察音声",
-      "AI要約",
-      "文字起こし",
-      "音声認識"
-    ],
-    "description": "スマホの音声入力でも声は文字になりますが、カルテの下書きにするには要約・形式の整理・医療用語の補正・電子カルテへの転記が足りません。スマホと専用のAI カルテの違いと、無理のない確かめ方を解説します。",
-    "publish_date": "2027-01-07",
-    "gbp_posted": false,
-    "source_refs": [],
-    "status": "queued"
-  },
-  {
-    "slug": "yoshin-kiroku-tsunagu-20270108",
-    "title": "予診で聞いた内容を診察でもう一度聞いてしまうのはなぜ？問診と診察の記録をつなぐ考え方",
-    "category": "ehr-linkage",
-    "main_keyword": "予診",
-    "cluster": [
-      "AI カルテ",
-      "電子カルテ",
-      "転記",
-      "SOAP"
-    ],
-    "description": "予診で聞いた内容を診察でもう一度聞いてしまう原因は、予診と診察の記録が別々に管理されていることにあります。問診票とカルテのSOAPの項目をそろえ、AI カルテの下書きと合わせて確認する、記録をつなぐ考え方を解説します。",
-    "publish_date": "2027-01-08",
-    "gbp_posted": false,
-    "source_refs": [],
-    "status": "queued"
-  },
-  {
-    "slug": "footswitch-sousa-20270109",
-    "title": "AIカルテの操作は難しい？診察を止めないフットスイッチ操作のしくみ",
-    "category": "operations",
-    "main_keyword": "フットスイッチ",
-    "cluster": [
-      "AI カルテ",
-      "音声認識",
-      "診察音声"
-    ],
-    "description": "AI カルテの操作は難しいのかという疑問にお答えします。カルステップはフットスイッチを足で踏むだけで診察音声の記録を開始・停止できるため、診察の手を止めずに使えます。踏み間違いを減らす置き場所の決め方もご紹介します。",
-    "publish_date": "2027-01-09",
-    "gbp_posted": false,
-    "source_refs": [],
-    "status": "queued"
-  },
-  {
-    "slug": "hanboubi-karte-20270110",
-    "title": "発熱外来やワクチン接種で患者さんが多い日、カルテはどう回せばいい？",
-    "category": "efficiency",
-    "main_keyword": "患者さんが多い日",
-    "cluster": [
-      "AI カルテ",
-      "カルテ入力",
-      "診療効率化",
-      "残業",
-      "医療DX"
-    ],
-    "description": "発熱外来やワクチン接種の時期など患者さんが多い日は、1件ごとの記録が短くても件数分が溜まり、取り違えも起きやすくなります。1件ごとに下書きまで作るリズムの決め方と、AI カルテの活用について解説します。",
-    "publish_date": "2027-01-10",
-    "gbp_posted": false,
-    "source_refs": [],
-    "status": "queued"
-  },
-  {
-    "slug": "gaikokujin-shinsatsu-honyaku-20270111",
-    "title": "外国人の患者さんの診察はどう記録する？翻訳とカルテ作成を一緒に進める方法",
-    "category": "ai-karte-basics",
-    "main_keyword": "翻訳",
-    "cluster": [
-      "AI カルテ",
-      "診察音声",
-      "AI要約",
-      "文字起こし",
-      "音声認識"
-    ],
-    "description": "外国人の患者さんの診察は、症状の聞き取りと日本語カルテへの記録の両方に手間がかかります。リアルタイム翻訳と診察音声からの下書き作成を組み合わせる進め方や、院内でできる工夫を、ITが苦手な院長先生にもわかりやすく解説します。",
-    "publish_date": "2027-01-11",
-    "gbp_posted": false,
-    "source_refs": [],
-    "status": "queued"
-  },
-  {
-    "slug": "denshi-karte-shougai-20270112",
-    "title": "電子カルテが止まったら診察の記録はどうする？障害のときも記録を止めない備え",
-    "category": "ehr-linkage",
-    "main_keyword": "電子カルテ",
-    "cluster": [
-      "AI カルテ",
-      "転記",
-      "SOAP"
-    ],
-    "description": "電子カルテが障害やメンテナンスで止まっても、診察の記録まで止める必要はありません。音声から下書きを作って復旧後に転記する方法と、紙メモの様式や転記の順番を平時に決めておく備えを解説します。",
-    "publish_date": "2027-01-12",
-    "gbp_posted": false,
-    "source_refs": [],
-    "status": "queued"
-  },
-  {
-    "slug": "ai-karte-ryoukin-hikaku-20270113",
-    "title": "AIカルテの料金はどう比べればいい？月額固定と従量課金の違い",
-    "category": "cost-subsidy",
-    "main_keyword": "料金",
-    "cluster": [
-      "AI カルテ",
-      "初期費用",
-      "保守",
-      "AI使用料"
-    ],
-    "description": "AI カルテの料金は、月額の数字だけでは比べられません。初期費用・月額固定費・従量課金の違いを整理し、診察件数と利用時間から総額を試算する手順と、カルステップの料金体系を院長向けにわかりやすく解説します。",
-    "publish_date": "2027-01-13",
-    "gbp_posted": false,
-    "source_refs": [],
-    "status": "queued"
-  },
-  {
-    "slug": "byoujou-setsumei-kiroku-20270114",
-    "title": "病状説明に時間をかけた日のカルテが重くなるのはなぜ？説明内容を記録に残す工夫",
-    "category": "efficiency",
-    "main_keyword": "病状説明",
-    "cluster": [
-      "AI カルテ",
-      "カルテ入力",
-      "診療効率化",
-      "残業",
-      "医療DX"
-    ],
-    "description": "病状説明に時間をかけた日にカルテが重くなるのは、説明した内容そのものが記録の対象になるからです。説明の最後に「今日決まったこと」を言い直す工夫と、AI カルテで下書きを用意する進め方を、院長先生向けにわかりやすく解説します。",
-    "publish_date": "2027-01-14",
-    "gbp_posted": false,
-    "source_refs": [],
-    "status": "queued"
-  },
-  {
-    "slug": "onsei-gakushu-chosei-20270115",
-    "title": "音声入力は使うほど賢くなる？AIカルテの「学習」と医院ごとの調整のしくみ",
-    "category": "ai-karte-basics",
-    "main_keyword": "音声入力",
-    "cluster": [
-      "AI カルテ",
-      "診察音声",
-      "AI要約",
-      "文字起こし",
-      "音声認識"
-    ],
-    "description": "音声入力のAI カルテは、使うほど自動で賢くなるわけではありません。入力データが学習に使われない設計の理由と、補正辞書やプロンプトの調整で医院に合わせる具体的な方法を、院長向けにわかりやすく解説します。",
-    "publish_date": "2027-01-15",
-    "gbp_posted": false,
-    "source_refs": [],
-    "status": "queued"
-  },
-  {
-    "slug": "futatsu-shinsatsushitsu-20270116",
-    "title": "2つの診察室を行き来する日のカルテはどう管理する？並行する診察の記録を取り違えない工夫",
-    "category": "operations",
-    "main_keyword": "記録",
-    "cluster": [
-      "AI カルテ",
-      "電子カルテ",
-      "転記",
-      "SOAP"
-    ],
-    "description": "2つの診察室を行き来する日は、記録のタイミングがずれ、別の患者さんの内容と混ざる取り違えが起きやすくなります。防ぐには、1件ごとに記録を区切り、その場で下書きまで作って確認する進め方が有効です。",
-    "publish_date": "2027-01-16",
-    "gbp_posted": false,
-    "source_refs": [],
-    "status": "queued"
-  },
-  {
-    "slug": "support-update-20270117",
-    "title": "導入したあとも改善される？AIカルテを選ぶときのサポートとアップデートの見方",
-    "category": "operations",
-    "main_keyword": "アップデート",
-    "cluster": [
-      "AI カルテ",
-      "フットスイッチ",
-      "音声認識",
-      "診察音声"
-    ],
-    "description": "AI カルテを選ぶときは、導入時の機能だけでなく、導入後のサポートやアップデートの体制も大切です。アップデート履歴の公開状況や、無料トライアル中の問い合わせで確かめる方法を、院長先生向けにわかりやすく解説します。",
-    "publish_date": "2027-01-17",
-    "gbp_posted": false,
-    "source_refs": [],
-    "status": "queued"
-  },
-  {
-    "slug": "kaigyou-kiroku-shukan-20270118",
-    "title": "開業したばかりの医院でカルテ作成が回らない？最初の記録習慣の作り方",
-    "category": "efficiency",
-    "main_keyword": "開業",
-    "cluster": [
-      "AI カルテ",
-      "カルテ入力",
-      "診療効率化",
-      "残業",
-      "医療DX"
-    ],
-    "description": "開業したばかりの医院では診療以外の業務が重なり、カルテ作成が後回しになりがちです。患者さんが増える前に「診察終了時点でどこまで書き終えるか」という自院ルールを決め、最初の記録習慣をつくる考え方を解説します。",
-    "publish_date": "2027-01-18",
-    "gbp_posted": false,
-    "source_refs": [],
-    "status": "queued"
-  },
-  {
-    "slug": "zatsudan-yoyaku-20270119",
-    "title": "診察中の雑談やあいづちはカルテに残る？AI要約が残すものと残さないもの",
-    "category": "ai-karte-basics",
-    "main_keyword": "AI要約",
-    "cluster": [
-      "AI カルテ",
-      "診察音声",
-      "文字起こし",
-      "音声認識"
-    ],
-    "description": "診察中のあいづちや雑談は、そのままの形ではカルテに残りません。AI要約が診察音声から拾う情報と拾わない情報、生活背景の扱い、下書きを確認するときのコツを、院長先生向けにわかりやすく解説します。",
-    "publish_date": "2027-01-19",
-    "gbp_posted": false,
-    "source_refs": [],
-    "status": "queued"
-  }
+ {
+  "slug": "ai-karte-vs-mojiokoshi-20261117",
+  "title": "文字起こしとAIカルテは何が違う？診察音声がカルテになるまでの違い",
+  "category": "ai-karte-basics",
+  "main_keyword": "AI カルテ",
+  "cluster": [
+   "診察音声",
+   "AI要約",
+   "文字起こし",
+   "音声認識"
+  ],
+  "description": "文字起こしは診察音声を会話の記録としてテキストにする技術で、AI カルテはAI要約などでカルテの形に整えるところまで支援する仕組みです。音声認識の役割から電子カルテへの反映まで、両者の違いを分かりやすく解説します。",
+  "status": "published",
+  "publish_date": "2026-11-17",
+  "gbp_posted": true,
+  "source_refs": [
+   "https://mjs.main.jp/karustep-LP/"
+  ]
+ },
+ {
+  "slug": "soap-ai-yakuwari-20261119",
+  "title": "AIシュライバーとは？SOAP形式の下書きを作る仕組みと医師の役割",
+  "category": "ehr-linkage",
+  "main_keyword": "AIシュライバー",
+  "cluster": [
+   "AI カルテ",
+   "電子カルテ",
+   "転記",
+   "SOAP"
+  ],
+  "description": "AIシュライバーとは、診察の記録作成を支援するAIの総称です。文字起こしやAI要約など4つの役割、SOAP形式の基本、下書きが電子カルテへ転記されるまでの流れ、記録を確定する医師の役割をわかりやすく解説します。",
+  "status": "published",
+  "publish_date": "2026-11-19",
+  "gbp_posted": true,
+  "source_refs": [
+   "https://mjs.main.jp/karustep-LP/"
+  ]
+ },
+ {
+  "slug": "dounyu-mae-seiri-20261120",
+  "title": "AI カルテ導入前に整理したい5つのポイント｜作業の流れと診察室の環境づくり",
+  "category": "operations",
+  "main_keyword": "AI カルテ",
+  "cluster": [
+   "フットスイッチ",
+   "音声認識",
+   "診察音声"
+  ],
+  "description": "AI カルテの導入を検討しているクリニックの院長向けに、事前に整理しておきたいカルテ作成の流れ、診察室の録音環境、端末とOS、電子カルテの種類、スタッフとの役割分担の5つの観点を、わかりやすく解説します。",
+  "status": "published",
+  "publish_date": "2026-11-20",
+  "gbp_posted": true,
+  "source_refs": [
+   "https://mjs.main.jp/karustep-LP/"
+  ]
+ },
+ {
+  "slug": "dounyu-checklist-20261121",
+  "title": "AI カルテ導入前チェックリスト｜院長が確認したいポイント",
+  "category": "operations",
+  "main_keyword": "AI カルテ",
+  "cluster": [
+   "フットスイッチ",
+   "音声認識",
+   "診察音声"
+  ],
+  "description": "AI カルテの導入を検討しているクリニック院長向けに、使用端末やOS、電子カルテとの連携、診察音声を拾うマイク環境、トライアルで確認したい項目など、導入前に押さえておきたいチェックポイントを箇条書きで整理しました。",
+  "status": "published",
+  "publish_date": "2026-11-21",
+  "gbp_posted": true,
+  "source_refs": [
+   "https://mjs.main.jp/karustep-LP/"
+  ]
+ },
+ {
+  "slug": "karte-nyuryoku-futan-20261122",
+  "title": "カルテ入力の負担はどこから来る？診察後の記録作業を減らす考え方",
+  "category": "efficiency",
+  "main_keyword": "カルテ入力",
+  "cluster": [
+   "AI カルテ",
+   "診療効率化",
+   "残業",
+   "医療DX"
+  ],
+  "description": "カルテ入力の負担は、診察中に対話と入力を同時に行うことと、診察後に思い出しながら書くことから生まれます。診察と記録を分けて考える進め方と、AI カルテを活用した診療効率化の考え方を解説します。",
+  "status": "published",
+  "publish_date": "2026-11-22",
+  "gbp_posted": true,
+  "source_refs": [
+   "https://mjs.main.jp/karustep-LP/"
+  ]
+ },
+ {
+  "slug": "karte-zangyo-20261123",
+  "title": "カルテの残業はなぜ起きる？診察後の記録作業を減らす考え方",
+  "category": "efficiency",
+  "main_keyword": "残業",
+  "cluster": [
+   "AI カルテ",
+   "カルテ入力",
+   "診療効率化",
+   "医療DX"
+  ],
+  "description": "カルテの残業はなぜ起きるのでしょうか。原因の一つは、診察後にまとめて行うカルテ入力の進め方です。AI カルテを使って「下書きを確認して直す」作業に切り替える考え方と、運用で検討したい点を院長向けに解説します。",
+  "status": "published",
+  "publish_date": "2026-11-23",
+  "gbp_posted": true,
+  "source_refs": [
+   "https://mjs.main.jp/karustep-LP/"
+  ]
+ },
+ {
+  "slug": "karte-hiyou-naibun-20261125",
+  "title": "音声でカルテを作る仕組みの費用はいくらかかる？初期費用と月額の内訳",
+  "category": "cost-subsidy",
+  "main_keyword": "初期費用",
+  "cluster": [
+   "AI カルテ",
+   "保守",
+   "AI使用料"
+  ],
+  "description": "AI カルテの費用は、導入時の初期費用と、毎月の保守費用・AI使用料に分けると全体像がつかめます。カルステップの料金を例に、それぞれの費用の意味と金額の目安を、ITに詳しくない院長先生にもわかるように解説します。",
+  "status": "published",
+  "publish_date": "2026-11-25",
+  "gbp_posted": true,
+  "source_refs": [
+   "https://mjs.main.jp/karustep-LP/"
+  ]
+ },
+ {
+  "slug": "onsei-ninshiki-yoyaku-20261126",
+  "title": "診察の音声はどこまで正確に文字になる？音声認識とAI要約の役割分担",
+  "category": "ai-karte-basics",
+  "main_keyword": "音声認識",
+  "cluster": [
+   "AI カルテ",
+   "診察音声",
+   "AI要約",
+   "文字起こし"
+  ],
+  "description": "診察の音声はどこまで正確に文字になるのでしょうか。文字の正確さは音声認識が、カルテとしての使いやすさはAI要約が担います。AI カルテの仕組みと2つの役割分担、医師が確認すべき点をわかりやすく解説します。",
+  "status": "published",
+  "publish_date": "2026-11-26",
+  "gbp_posted": true,
+  "source_refs": [
+   "https://mjs.main.jp/karustep-LP/"
+  ]
+ },
+ {
+  "slug": "muryo-trial-nagare-20261127",
+  "title": "無料トライアルでは何を確認すればいい？1週間で見たいポイント",
+  "category": "operations",
+  "main_keyword": "無料トライアル",
+  "cluster": [
+   "AI カルテ",
+   "フットスイッチ",
+   "音声認識",
+   "診察音声"
+  ],
+  "description": "カルステップの1週間の無料トライアルで確認したいのは、診察音声の聞き取り、AI要約の下書きの読みやすさ、フットスイッチの操作、電子カルテへの転記の手間の4点です。試し方の流れと各ポイントの見方を院長向けにわかりやすく解説します。",
+  "status": "published",
+  "publish_date": "2026-11-27",
+  "gbp_posted": true,
+  "source_refs": [
+   "https://mjs.main.jp/karustep-LP/"
+  ]
+ },
+ {
+  "slug": "iryo-dx-kouritsuka-20261128",
+  "title": "医療DXとAI カルテ｜小規模クリニックの診療効率化の進め方",
+  "category": "efficiency",
+  "main_keyword": "AI カルテ",
+  "cluster": [
+   "カルテ入力",
+   "診療効率化",
+   "残業",
+   "医療DX"
+  ],
+  "description": "AI カルテは、診察音声からカルテの下書きを作り、記録作成を支援する仕組みです。医療DXの考え方をふまえ、少人数で運営する小規模クリニックがカルテ入力などの負担を見直し、診療効率化を少しずつ進める方法を解説します。",
+  "status": "published",
+  "publish_date": "2026-11-28",
+  "gbp_posted": true,
+  "source_refs": [
+   "https://mjs.main.jp/karustep-LP/"
+  ]
+ },
+ {
+  "slug": "soap-tenki-nidodegima-20261129",
+  "title": "SOAPの要約を電子カルテへ転記するとき二度手間になるのはなぜ？防ぐコツ",
+  "category": "ehr-linkage",
+  "main_keyword": "転記",
+  "cluster": [
+   "AI カルテ",
+   "電子カルテ",
+   "SOAP"
+  ],
+  "description": "SOAPの要約を電子カルテへ転記するときの二度手間は、メモと電子カルテに同じ内容を二度書く進め方から生まれます。AI カルテと電子カルテの関係を整理し、下書きを起点に「確認して仕上げる」流れへ変える3つのコツを解説します。",
+  "status": "published",
+  "publish_date": "2026-11-29",
+  "gbp_posted": true,
+  "source_refs": [
+   "https://mjs.main.jp/karustep-LP/"
+  ]
+ },
+ {
+  "slug": "hojokin-kihon-20261130",
+  "title": "AI カルテ導入と補助金の基礎知識｜医療DX関連の支援策を確認するポイント",
+  "category": "cost-subsidy",
+  "main_keyword": "AI カルテ",
+  "cluster": [
+   "初期費用",
+   "保守",
+   "補助金"
+  ],
+  "description": "AI カルテの導入を検討しているクリニックの院長向けに、初期費用や保守の範囲を確認するときに一緒に知っておきたい医療DX関連の補助金の基礎知識と、公募要領で確認するポイント、検討時の注意点をわかりやすく解説します。",
+  "status": "published",
+  "publish_date": "2026-11-30",
+  "gbp_posted": true,
+  "source_refs": [
+   "https://mjs.main.jp/karustep-LP/"
+  ]
+ },
+ {
+  "slug": "mukishinryoka-20261201",
+  "title": "AI カルテが向いている診療科とは？診察音声の要約が活きる場面",
+  "category": "ai-karte-basics",
+  "main_keyword": "AI カルテ",
+  "cluster": [
+   "診察音声",
+   "AI要約",
+   "文字起こし",
+   "音声認識"
+  ],
+  "description": "AI カルテは、診察音声の文字起こしとAI要約でカルテの下書きを作る仕組みです。内科や心療内科など対話の多い診療で活きやすい理由と、処置中心の場面での工夫、向き・不向きを診療スタイルで考える視点を解説します。",
+  "status": "published",
+  "publish_date": "2026-12-01",
+  "gbp_posted": true,
+  "source_refs": [
+   "https://mjs.main.jp/karustep-LP/"
+  ]
+ },
+ {
+  "slug": "kanja-doui-hairyo-20261202",
+  "title": "AI カルテ導入時の患者説明と同意｜診察音声を扱うときの配慮",
+  "category": "operations",
+  "main_keyword": "AI カルテ",
+  "cluster": [
+   "フットスイッチ",
+   "音声認識",
+   "診察音声"
+  ],
+  "description": "AI カルテ導入時に欠かせない患者さんへの説明と同意、診察音声を扱うときの配慮をわかりやすく解説。説明内容の例や院内ルールの共有、フットスイッチで録音を止めやすい運用の考え方も紹介します。",
+  "status": "published",
+  "publish_date": "2026-12-02",
+  "gbp_posted": true,
+  "source_refs": [
+   "https://mjs.main.jp/karustep-LP/"
+  ]
+ },
+ {
+  "slug": "tenki-miss-20261204",
+  "title": "電子カルテの転記ミスはなぜ起きる？下書きを使った防ぎ方",
+  "category": "ehr-linkage",
+  "main_keyword": "転記ミス",
+  "cluster": [
+   "AI カルテ",
+   "電子カルテ",
+   "転記",
+   "SOAP"
+  ],
+  "description": "電子カルテの転記ミスは、注意力不足だけでなく、打ち直しの工程そのものから生まれます。転記ミスが起きる理由と、AI カルテの下書きを土台に転記の工程を減らす方法、数値と固有名詞を重点的に見直す確認のコツを解説します。",
+  "status": "published",
+  "publish_date": "2026-12-04",
+  "gbp_posted": true,
+  "source_refs": [
+   "https://mjs.main.jp/karustep-LP/"
+  ]
+ },
+ {
+  "slug": "hiyo-taikoka-20261205",
+  "title": "AI カルテの費用対効果を考える｜保守とAI使用料の見方",
+  "category": "cost-subsidy",
+  "main_keyword": "AI カルテ",
+  "cluster": [
+   "初期費用",
+   "保守",
+   "補助金"
+  ],
+  "description": "AI カルテの費用対効果は、金額だけでなくカルテ作成の手間の減り方なども含めて考えることが大切です。初期費用・保守・AI使用料の見方、補助金を検討するときの注意点、無料トライアルの使い方を院長向けに解説します。",
+  "status": "published",
+  "publish_date": "2026-12-05",
+  "gbp_posted": true,
+  "source_refs": [
+   "https://mjs.main.jp/karustep-LP/"
+  ]
+ },
+ {
+  "slug": "karte-jikan-mieruka-20261208",
+  "title": "カルテ作成に1日どれくらい時間がかかっている？記録作業の見える化のしかた",
+  "category": "efficiency",
+  "main_keyword": "カルテ作成",
+  "cluster": [
+   "AI カルテ",
+   "カルテ入力",
+   "診療効率化",
+   "残業",
+   "医療DX"
+  ],
+  "description": "カルテ作成にかかる時間は、感覚だけでは把握しにくいものです。1週間の簡易メモで診察終了時刻とカルテ完了時刻を記録し、1件あたりの時間と残件数を数える見える化の方法と、AI カルテによる負担軽減の考え方を解説します。",
+  "publish_date": "2026-12-08",
+  "gbp_posted": true,
+  "source_refs": [],
+  "status": "published"
+ },
+ {
+  "slug": "iryou-yougo-goninshiki-20261210",
+  "title": "音声入力で医療用語が間違って変換されるのはなぜ？よくある誤認識と直し方",
+  "category": "ai-karte-basics",
+  "main_keyword": "音声入力",
+  "cluster": [
+   "AI カルテ",
+   "診察音声",
+   "AI要約",
+   "文字起こし",
+   "音声認識"
+  ],
+  "description": "音声入力で医療用語が誤変換される主な原因は、同音異義語や専門用語の多さ、話し方や周囲の環境にあります。音声認識の仕組みと誤認識が起きやすい場面、補正辞書の活用や下書き確認のコツなど、実務で役立つ直し方を解説します。",
+  "publish_date": "2026-12-10",
+  "gbp_posted": true,
+  "source_refs": [],
+  "status": "published"
+ },
+ {
+  "slug": "kami-karte-onsei-20261212",
+  "title": "紙カルテの医院でも音声入力は使える？ラベル印刷という方法",
+  "category": "ehr-linkage",
+  "main_keyword": "紙カルテ",
+  "cluster": [
+   "AI カルテ",
+   "電子カルテ",
+   "転記",
+   "SOAP"
+  ],
+  "description": "電子カルテがない紙カルテの医院でも、AI カルテの音声入力は活用できます。診察音声から作ったAI要約を印刷して紙カルテに貼る運用の流れと、現場で迷わないための確認や貼り方のコツをわかりやすく解説します。",
+  "publish_date": "2026-12-12",
+  "gbp_posted": true,
+  "source_refs": [],
+  "status": "published"
+ },
+ {
+  "slug": "shinsatsu-ato-karte-20261214",
+  "title": "診察後にカルテが終わらないのはなぜ？記録が溜まる原因とその日のうちに終わらせる工夫",
+  "category": "efficiency",
+  "main_keyword": "カルテ",
+  "cluster": [
+   "AI カルテ",
+   "カルテ入力",
+   "診療効率化",
+   "残業",
+   "医療DX"
+  ],
+  "description": "診察後にカルテが終わらない主な原因は、後回しにした記録が積み重なり、時間がたつほど思い出す負担が増えることです。記録が溜まる仕組みと、診察の区切りで下書きを確認するなど、その日のうちに終える進め方を解説します。",
+  "publish_date": "2026-12-14",
+  "gbp_posted": true,
+  "source_refs": [],
+  "status": "published"
+ },
+ {
+  "slug": "denshi-karte-onsei-tsuika-20261216",
+  "title": "電子カルテを買い替えずに音声入力だけ足せる？転記方式の仕組み",
+  "category": "ehr-linkage",
+  "main_keyword": "電子カルテ",
+  "cluster": [
+   "AI カルテ",
+   "転記",
+   "SOAP"
+  ],
+  "description": "電子カルテを買い替えずに音声入力を足せるのか、という疑問にお答えします。クリップボード経由の転記方式の仕組みと、AI カルテで下書きをつくる流れ、SOAP形式での整理、転記ミスを防ぐ運用のコツまで、院長先生向けにわかりやすく解説します。",
+  "publish_date": "2026-12-16",
+  "gbp_posted": true,
+  "source_refs": [],
+  "status": "published"
+ },
+ {
+  "slug": "onsei-seido-shinryouka-20261218",
+  "title": "音声入力の精度は診療科で違う？対話が多い診療と処置が多い診療での使い分け",
+  "category": "ai-karte-basics",
+  "main_keyword": "音声入力",
+  "cluster": [
+   "AI カルテ",
+   "診察音声",
+   "AI要約",
+   "文字起こし",
+   "音声認識"
+  ],
+  "description": "AI カルテの音声入力は、診療科の名前より「対話が多いかどうか」で活き方が変わります。診察音声の文字起こしとAI要約の仕組みから、対話中心と処置中心の診療での使い分けと、自院に合うかを判断する視点を解説します。",
+  "publish_date": "2026-12-18",
+  "gbp_posted": true,
+  "source_refs": [],
+  "status": "published"
+ },
+ {
+  "slug": "kiroku-tool-teichaku-20261220",
+  "title": "記録ツールをスタッフが使ってくれないのはなぜ？現場に定着させる進め方",
+  "category": "operations",
+  "main_keyword": "記録ツール",
+  "cluster": [
+   "AI カルテ",
+   "フットスイッチ",
+   "音声認識",
+   "診察音声"
+  ],
+  "description": "新しい記録ツールが現場に定着しない背景には、慣れたやり方への安心感、操作を覚える負担、導入目的が伝わっていないことがあります。小さく始める、手順を絞るなど、スタッフが無理なく使い続けるための進め方を解説します。",
+  "publish_date": "2026-12-20",
+  "gbp_posted": true,
+  "source_refs": [],
+  "status": "published"
+ },
+ {
+  "slug": "shinsatsushitsu-souon-20261223",
+  "title": "診察室がうるさいと音声入力は使えない？マイクと録音環境の整え方",
+  "category": "ai-karte-basics",
+  "main_keyword": "音声入力",
+  "cluster": [
+   "AI カルテ",
+   "診察音声",
+   "AI要約",
+   "文字起こし",
+   "音声認識"
+  ],
+  "description": "診察室の空調音やドアの開閉音、待合室の声があっても音声入力は使えるのでしょうか。音声認識の聞き取りが録音環境に左右される理由と、マイクの置き方や診察前の試し録音など、すぐにできる整え方を解説します。",
+  "publish_date": "2026-12-23",
+  "gbp_posted": true,
+  "source_refs": [],
+  "status": "published"
+ },
+ {
+  "slug": "shitagaki-kakunin-jikan-20261225",
+  "title": "カルテの下書きを確認するのにどれくらい時間がかかる？ゼロから書く場合との違い",
+  "category": "efficiency",
+  "main_keyword": "下書き",
+  "cluster": [
+   "AI カルテ",
+   "カルテ入力",
+   "診療効率化",
+   "残業",
+   "医療DX"
+  ],
+  "description": "カルテの下書き確認にかかる時間は、内容によって変わるため一律には言えません。ゼロから書く場合と作業の中身がどう違うか、見落としを防ぐ確認の順番、AI カルテの役割を、院長向けにわかりやすく解説します。",
+  "publish_date": "2026-12-25",
+  "gbp_posted": true,
+  "source_refs": [],
+  "status": "published"
+ },
+ {
+  "slug": "houmon-shinryou-kiroku-20261227",
+  "title": "訪問診療（在宅）の記録はどうする？院外でのカルテ作成の進め方",
+  "category": "ehr-linkage",
+  "main_keyword": "訪問診療",
+  "cluster": [
+   "AI カルテ",
+   "電子カルテ",
+   "転記",
+   "SOAP"
+  ],
+  "description": "訪問診療（在宅）では訪問先でメモを取り、帰院後にカルテへまとめる進め方が一般的です。時間がたつほど思い出す負担が増えるため、訪問の区切りごとに要点を残す工夫や院外での注意点、AI カルテの活用までわかりやすく解説します。",
+  "publish_date": "2026-12-27",
+  "gbp_posted": false,
+  "source_refs": [],
+  "status": "queued"
+ },
+ {
+  "slug": "hougen-hayakuchi-seido-20261229",
+  "title": "方言や早口でも音声入力は聞き取れる？話し方で変わる精度と工夫",
+  "category": "ai-karte-basics",
+  "main_keyword": "音声入力",
+  "cluster": [
+   "AI カルテ",
+   "診察音声",
+   "AI要約",
+   "文字起こし",
+   "音声認識"
+  ],
+  "description": "方言や早口は音声入力の聞き取りに影響することがあります。ただ、診察の会話は文脈で補われやすく、話し方の工夫や補正辞書で対応できる部分も大きいです。音声認識と話し方の関係や、誤変換を減らすコツを院長向けにわかりやすく解説します。",
+  "publish_date": "2026-12-29",
+  "gbp_posted": false,
+  "source_refs": [],
+  "status": "queued"
+ },
+ {
+  "slug": "onsei-data-security-20270102",
+  "title": "診察音声のデータはどこでどう扱われる？導入前に確認したいセキュリティの要点",
+  "category": "operations",
+  "main_keyword": "診察音声",
+  "cluster": [
+   "AI カルテ",
+   "音声認識",
+   "セキュリティ"
+  ],
+  "description": "AI カルテの導入前に確認したい診察音声データの扱い方とセキュリティの要点を、院長向けにわかりやすく解説します。処理する場所、送信先、暗号化、AIの学習への利用、3省2ガイドライン、契約先の見方と、カルステップでの扱いを紹介します。",
+  "publish_date": "2027-01-02",
+  "gbp_posted": false,
+  "source_refs": [],
+  "status": "queued"
+ },
+ {
+  "slug": "mac-taiou-kankyo-20270104",
+  "title": "AIカルテはMacでも使える？対応環境を確認するポイント",
+  "category": "operations",
+  "main_keyword": "Mac",
+  "cluster": [
+   "AI カルテ",
+   "フットスイッチ",
+   "音声認識",
+   "診察音声"
+  ],
+  "description": "カルステップはmacOS 13 Ventura以降のMacで利用でき、Appleシリコン・Intelのどちらにも対応しています。AI カルテをMacで使う前に確認したいOSのバージョン、USB機器、電子カルテ側の環境、試し方を解説します。",
+  "publish_date": "2027-01-04",
+  "gbp_posted": false,
+  "source_refs": [],
+  "status": "queued"
+ },
+ {
+  "slug": "shoshin-karte-jikan-20270106",
+  "title": "初診のカルテ作成に時間がかかるのはなぜ？情報量が多い診察の記録を進める考え方",
+  "category": "efficiency",
+  "main_keyword": "初診",
+  "cluster": [
+   "AI カルテ",
+   "カルテ入力",
+   "診療効率化",
+   "残業",
+   "医療DX"
+  ],
+  "description": "初診のカルテ作成に時間がかかるのは、聞き取る項目と残すべき情報が再診より多いためです。聞き取りの順番を院内の型として決める方法や、AI カルテで下書きを用意する進め方など、記録の負担を変える考え方を解説します。",
+  "publish_date": "2027-01-06",
+  "gbp_posted": false,
+  "source_refs": [],
+  "status": "queued"
+ },
+ {
+  "slug": "sumaho-onsei-karte-20270107",
+  "title": "スマホの音声入力でカルテは作れる？専用ツールとの違い",
+  "category": "ai-karte-basics",
+  "main_keyword": "音声入力",
+  "cluster": [
+   "AI カルテ",
+   "診察音声",
+   "AI要約",
+   "文字起こし",
+   "音声認識"
+  ],
+  "description": "スマホの音声入力でも声は文字になりますが、カルテの下書きにするには要約・形式の整理・医療用語の補正・電子カルテへの転記が足りません。スマホと専用のAI カルテの違いと、無理のない確かめ方を解説します。",
+  "publish_date": "2027-01-07",
+  "gbp_posted": false,
+  "source_refs": [],
+  "status": "queued"
+ },
+ {
+  "slug": "yoshin-kiroku-tsunagu-20270108",
+  "title": "予診で聞いた内容を診察でもう一度聞いてしまうのはなぜ？問診と診察の記録をつなぐ考え方",
+  "category": "ehr-linkage",
+  "main_keyword": "予診",
+  "cluster": [
+   "AI カルテ",
+   "電子カルテ",
+   "転記",
+   "SOAP"
+  ],
+  "description": "予診で聞いた内容を診察でもう一度聞いてしまう原因は、予診と診察の記録が別々に管理されていることにあります。問診票とカルテのSOAPの項目をそろえ、AI カルテの下書きと合わせて確認する、記録をつなぐ考え方を解説します。",
+  "publish_date": "2027-01-08",
+  "gbp_posted": false,
+  "source_refs": [],
+  "status": "queued"
+ },
+ {
+  "slug": "footswitch-sousa-20270109",
+  "title": "AIカルテの操作は難しい？診察を止めないフットスイッチ操作のしくみ",
+  "category": "operations",
+  "main_keyword": "フットスイッチ",
+  "cluster": [
+   "AI カルテ",
+   "音声認識",
+   "診察音声"
+  ],
+  "description": "AI カルテの操作は難しいのかという疑問にお答えします。カルステップはフットスイッチを足で踏むだけで診察音声の記録を開始・停止できるため、診察の手を止めずに使えます。踏み間違いを減らす置き場所の決め方もご紹介します。",
+  "publish_date": "2027-01-09",
+  "gbp_posted": false,
+  "source_refs": [],
+  "status": "queued"
+ },
+ {
+  "slug": "hanboubi-karte-20270110",
+  "title": "発熱外来やワクチン接種で患者さんが多い日、カルテはどう回せばいい？",
+  "category": "efficiency",
+  "main_keyword": "患者さんが多い日",
+  "cluster": [
+   "AI カルテ",
+   "カルテ入力",
+   "診療効率化",
+   "残業",
+   "医療DX"
+  ],
+  "description": "発熱外来やワクチン接種の時期など患者さんが多い日は、1件ごとの記録が短くても件数分が溜まり、取り違えも起きやすくなります。1件ごとに下書きまで作るリズムの決め方と、AI カルテの活用について解説します。",
+  "publish_date": "2027-01-10",
+  "gbp_posted": false,
+  "source_refs": [],
+  "status": "queued"
+ },
+ {
+  "slug": "gaikokujin-shinsatsu-honyaku-20270111",
+  "title": "外国人の患者さんの診察はどう記録する？翻訳とカルテ作成を一緒に進める方法",
+  "category": "ai-karte-basics",
+  "main_keyword": "翻訳",
+  "cluster": [
+   "AI カルテ",
+   "診察音声",
+   "AI要約",
+   "文字起こし",
+   "音声認識"
+  ],
+  "description": "外国人の患者さんの診察は、症状の聞き取りと日本語カルテへの記録の両方に手間がかかります。リアルタイム翻訳と診察音声からの下書き作成を組み合わせる進め方や、院内でできる工夫を、ITが苦手な院長先生にもわかりやすく解説します。",
+  "publish_date": "2027-01-11",
+  "gbp_posted": false,
+  "source_refs": [],
+  "status": "queued"
+ },
+ {
+  "slug": "denshi-karte-shougai-20270112",
+  "title": "電子カルテが止まったら診察の記録はどうする？障害のときも記録を止めない備え",
+  "category": "ehr-linkage",
+  "main_keyword": "電子カルテ",
+  "cluster": [
+   "AI カルテ",
+   "転記",
+   "SOAP"
+  ],
+  "description": "電子カルテが障害やメンテナンスで止まっても、診察の記録まで止める必要はありません。音声から下書きを作って復旧後に転記する方法と、紙メモの様式や転記の順番を平時に決めておく備えを解説します。",
+  "publish_date": "2027-01-12",
+  "gbp_posted": false,
+  "source_refs": [],
+  "status": "queued"
+ },
+ {
+  "slug": "ai-karte-ryoukin-hikaku-20270113",
+  "title": "AIカルテの料金はどう比べればいい？月額固定と従量課金の違い",
+  "category": "cost-subsidy",
+  "main_keyword": "料金",
+  "cluster": [
+   "AI カルテ",
+   "初期費用",
+   "保守",
+   "AI使用料"
+  ],
+  "description": "AI カルテの料金は、月額の数字だけでは比べられません。初期費用・月額固定費・従量課金の違いを整理し、診察件数と利用時間から総額を試算する手順と、カルステップの料金体系を院長向けにわかりやすく解説します。",
+  "publish_date": "2027-01-13",
+  "gbp_posted": false,
+  "source_refs": [],
+  "status": "queued"
+ },
+ {
+  "slug": "byoujou-setsumei-kiroku-20270114",
+  "title": "病状説明に時間をかけた日のカルテが重くなるのはなぜ？説明内容を記録に残す工夫",
+  "category": "efficiency",
+  "main_keyword": "病状説明",
+  "cluster": [
+   "AI カルテ",
+   "カルテ入力",
+   "診療効率化",
+   "残業",
+   "医療DX"
+  ],
+  "description": "病状説明に時間をかけた日にカルテが重くなるのは、説明した内容そのものが記録の対象になるからです。説明の最後に「今日決まったこと」を言い直す工夫と、AI カルテで下書きを用意する進め方を、院長先生向けにわかりやすく解説します。",
+  "publish_date": "2027-01-14",
+  "gbp_posted": false,
+  "source_refs": [],
+  "status": "queued"
+ },
+ {
+  "slug": "onsei-gakushu-chosei-20270115",
+  "title": "音声入力は使うほど賢くなる？AIカルテの「学習」と医院ごとの調整のしくみ",
+  "category": "ai-karte-basics",
+  "main_keyword": "音声入力",
+  "cluster": [
+   "AI カルテ",
+   "診察音声",
+   "AI要約",
+   "文字起こし",
+   "音声認識"
+  ],
+  "description": "音声入力のAI カルテは、使うほど自動で賢くなるわけではありません。入力データが学習に使われない設計の理由と、補正辞書やプロンプトの調整で医院に合わせる具体的な方法を、院長向けにわかりやすく解説します。",
+  "publish_date": "2027-01-15",
+  "gbp_posted": false,
+  "source_refs": [],
+  "status": "queued"
+ },
+ {
+  "slug": "futatsu-shinsatsushitsu-20270116",
+  "title": "2つの診察室を行き来する日のカルテはどう管理する？並行する診察の記録を取り違えない工夫",
+  "category": "operations",
+  "main_keyword": "記録",
+  "cluster": [
+   "AI カルテ",
+   "電子カルテ",
+   "転記",
+   "SOAP"
+  ],
+  "description": "2つの診察室を行き来する日は、記録のタイミングがずれ、別の患者さんの内容と混ざる取り違えが起きやすくなります。防ぐには、1件ごとに記録を区切り、その場で下書きまで作って確認する進め方が有効です。",
+  "publish_date": "2027-01-16",
+  "gbp_posted": false,
+  "source_refs": [],
+  "status": "queued"
+ },
+ {
+  "slug": "support-update-20270117",
+  "title": "導入したあとも改善される？AIカルテを選ぶときのサポートとアップデートの見方",
+  "category": "operations",
+  "main_keyword": "アップデート",
+  "cluster": [
+   "AI カルテ",
+   "フットスイッチ",
+   "音声認識",
+   "診察音声"
+  ],
+  "description": "AI カルテを選ぶときは、導入時の機能だけでなく、導入後のサポートやアップデートの体制も大切です。アップデート履歴の公開状況や、無料トライアル中の問い合わせで確かめる方法を、院長先生向けにわかりやすく解説します。",
+  "publish_date": "2027-01-17",
+  "gbp_posted": false,
+  "source_refs": [],
+  "status": "queued"
+ },
+ {
+  "slug": "kaigyou-kiroku-shukan-20270118",
+  "title": "開業したばかりの医院でカルテ作成が回らない？最初の記録習慣の作り方",
+  "category": "efficiency",
+  "main_keyword": "開業",
+  "cluster": [
+   "AI カルテ",
+   "カルテ入力",
+   "診療効率化",
+   "残業",
+   "医療DX"
+  ],
+  "description": "開業したばかりの医院では診療以外の業務が重なり、カルテ作成が後回しになりがちです。患者さんが増える前に「診察終了時点でどこまで書き終えるか」という自院ルールを決め、最初の記録習慣をつくる考え方を解説します。",
+  "publish_date": "2027-01-18",
+  "gbp_posted": false,
+  "source_refs": [],
+  "status": "queued"
+ },
+ {
+  "slug": "zatsudan-yoyaku-20270119",
+  "title": "診察中の雑談やあいづちはカルテに残る？AI要約が残すものと残さないもの",
+  "category": "ai-karte-basics",
+  "main_keyword": "AI要約",
+  "cluster": [
+   "AI カルテ",
+   "診察音声",
+   "文字起こし",
+   "音声認識"
+  ],
+  "description": "診察中のあいづちや雑談は、そのままの形ではカルテに残りません。AI要約が診察音声から拾う情報と拾わない情報、生活背景の扱い、下書きを確認するときのコツを、院長先生向けにわかりやすく解説します。",
+  "publish_date": "2027-01-19",
+  "gbp_posted": false,
+  "source_refs": [],
+  "status": "queued"
+ }
 ]
