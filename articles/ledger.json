@@ -467,7 +467,7 @@
     ],
     "description": "訪問診療（在宅）では訪問先でメモを取り、帰院後にカルテへまとめる進め方が一般的です。時間がたつほど思い出す負担が増えるため、訪問の区切りごとに要点を残す工夫や院外での注意点、AI カルテの活用までわかりやすく解説します。",
     "publish_date": "2026-12-27",
-    "gbp_posted": false,
+    "gbp_posted": true,
     "source_refs": [],
     "status": "published"
   },
