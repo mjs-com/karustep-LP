@@ -104,7 +104,7 @@
    "保守",
    "AI使用料"
   ],
-  "description": "AI カルテの費用は、導入時の初期費用と、毎月の保守費用・AI使用料に分けると全体像がつかめます。カルステップの料金を例に、それぞれの費用の意味と金額の目安を、ITに詳しくない院長先生にもわかるように解説します。",
+  "description": "音声でカルテを作る仕組み（AI カルテ）の費用を、初期費用と毎月の保守費用・AI使用料に分けて解説します。カルステップの料金を例に、電子カルテの保守費用と並べて比べる見方もご紹介します。",
   "status": "published",
   "publish_date": "2026-11-25",
   "gbp_posted": true,
@@ -257,24 +257,6 @@
   "description": "電子カルテの転記ミスは、注意力不足だけでなく、打ち直しの工程そのものから生まれます。転記ミスが起きる理由と、AI カルテの下書きを土台に転記の工程を減らす方法、数値と固有名詞を重点的に見直す確認のコツを解説します。",
   "status": "published",
   "publish_date": "2026-12-04",
-  "gbp_posted": true,
-  "source_refs": [
-   "https://mjs.main.jp/karustep-LP/"
-  ]
- },
- {
-  "slug": "hiyo-taikoka-20261205",
-  "title": "AI カルテの費用対効果を考える｜保守とAI使用料の見方",
-  "category": "cost-subsidy",
-  "main_keyword": "AI カルテ",
-  "cluster": [
-   "初期費用",
-   "保守",
-   "補助金"
-  ],
-  "description": "AI カルテの費用対効果は、金額だけでなくカルテ作成の手間の減り方なども含めて考えることが大切です。初期費用・保守・AI使用料の見方、補助金を検討するときの注意点、無料トライアルの使い方を院長向けに解説します。",
-  "status": "published",
-  "publish_date": "2026-12-05",
   "gbp_posted": true,
   "source_refs": [
    "https://mjs.main.jp/karustep-LP/"
