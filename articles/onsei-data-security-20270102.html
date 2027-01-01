@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>診察音声のデータはどこでどう扱われる？導入前に確認したいセキュリティの要点｜カルステップ</title>
+<meta name="description" content="AI カルテの導入前に確認したい診察音声データの扱い方とセキュリティの要点を、院長向けにわかりやすく解説します。処理する場所、送信先、暗号化、AIの学習への利用、3省2ガイドライン、契約先の見方と、カルステップでの扱いを紹介します。">
+<link rel="canonical" href="https://mjs.main.jp/karustep-LP/articles/onsei-data-security-20270102.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/articles.css">
+<!-- Google Tag Manager -->
+        <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-TFX9WK2F');</script>
+        <!-- End Google Tag Manager -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "診察音声のデータはどこでどう扱われる？導入前に確認したいセキュリティの要点", "datePublished": "2027-01-02", "author": {"@type": "Organization", "name": "合同会社MJSカンパニー"}, "publisher": {"@type": "Organization", "name": "合同会社MJSカンパニー"}, "description": "AI カルテの導入前に確認したい診察音声データの扱い方とセキュリティの要点を、院長向けにわかりやすく解説します。処理する場所、送信先、暗号化、AIの学習への利用、3省2ガイドライン、契約先の見方と、カルステップでの扱いを紹介します。", "mainEntityOfPage": "https://mjs.main.jp/karustep-LP/articles/onsei-data-security-20270102.html"}</script>
+</head><body><!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TFX9WK2F"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+<header><a href="/karustep-LP/">カルステップ</a></header><main>
+<nav aria-label="パンくず"><a href="/karustep-LP/">カルステップLP</a> ＞ <a href="/karustep-LP/articles/">医療DX関連記事</a> ＞ 診察音声のデータはどこでどう扱われる？導入前に確認したいセキュリティの要点</nav>
+<article><h1>診察音声のデータはどこでどう扱われる？導入前に確認したいセキュリティの要点</h1><p class="meta"><time datetime="2027-01-02">2027-01-02</time> · 導入・運用</p>
+<p>AI カルテを導入する前に確認したいのは、次の点です。診察音声がどこで処理されるか、外部に送る場合は何をどこへ送るか、送るときに暗号化されるか、データがAIの学習に使われるか、どのガイドラインに沿った保護策がとられているか、契約先はどこか。カルステップの場合、音声データはパソコンの中で処理されます。外部へ送るのは文字起こしと要約のときだけで、そのときも暗号化したデータをAIに送ります。以下で、確認の手順と具体的な中身をご説明します。</p>
+<h2>診察音声のデータで、まず何を確認すればよい？</h2>
+<p>診察音声には、病状や生活の様子など、患者さんの個人情報が多く含まれます。そのため、AI カルテを検討するときは、便利さだけでなくデータの流れを確かめておくことが大切です。</p>
+<p>最初に見たいのは「どこで処理されるか」です。院内のパソコンの中で処理されるのか、外部のサーバーに送られるのかで、確認すべきことが変わります。外部に送る場合は、送る内容と送信先、そして通信が暗号化されるかを確認します。暗号化とは、途中で第三者に見られても読めない形に変えて送る仕組みのことです。</p>
+<p>あわせて、送ったデータがAIの学習に使われないか、どのガイドラインに沿って保護されているか、データを扱う会社とどのような契約を結ぶのかも確認しておくと安心です。</p>
+<h2>カルステップでは診察音声のデータをどう扱っている？</h2>
+<p>カルステップは、合同会社MJSカンパニーが提供するAI カルテ作成支援ツールで、現役の医師が開発しました。診察音声の文字起こし、AIによる要約、SOAP形式への整理、電子カルテへの転記を支援します。フットスイッチを足で踏むだけで、診察中の音声を自動で記録できます。</p>
+<p>公式サイトのFAQによると、音声データはパソコンの中で処理され、暗号化したデータをAIに送るのは文字起こしと要約のときだけです。送信先はMicrosoft社のAzureとGoogle社で、3省2ガイドラインに準拠した保護策がとられているとされています。3省2ガイドラインとは、厚生労働省・経済産業省・総務省が定めた、医療情報を扱うシステムの安全管理に関するガイドラインの総称です。参考資料として、マイクロソフトクラウドの「医療機関向けクラウドサービス対応セキュリティリファレンス（2024年度）」と「Google Cloud 3省2ガイドライン（日本）」が挙げられています。</p>
+<h2>Azureの音声認識とAIのセキュリティはどうなっている？</h2>
+<p>Azureの公式な説明では、Azure OpenAIに入力した内容や生成された結果は、他の顧客にもOpenAI社にも提供されません。また、許可や指示がある場合を除き、基盤モデルの学習や、Microsoftや第三者の製品・サービスの改善にも使われないとされています。Azureの音声認識（リアルタイム処理）では、音声はサーバーのメモリ上だけで処理されて保存されず、通信の途中のデータは暗号化されると説明されています。</p>
+<p>契約の形にも特徴があります。カルステップを利用するときは、医療機関がMicrosoft Azureと直接契約します（契約自体は無料です）。データを扱うクラウドと直接契約するため、契約内容をご自身の医院で確認できます。</p>
+<h2>導入前のセキュリティ確認はどう進める？</h2>
+<p>実務では、提供元の公式情報（FAQや契約書面）で、データの送信先と扱い方を確かめるところから始めるのがおすすめです。わからない点は、契約前に問い合わせて解消しておきましょう。院内で患者さんに説明するときにも、この確認が根拠になります。</p>
+<p>なお、AIが作るのはあくまで下書きです。最終的な確認と確定は医師が行います。データの扱いとあわせて、この運用の前提も院内で共有しておくと、安心して使い始められます。</p>
+
+</article>
+<aside class="related"><h2>関連記事</h2><ul><li><a href="kiroku-tool-teichaku-20261220.html">記録ツールをスタッフが使ってくれないのはなぜ？現場に定着させる進め方</a></li><li><a href="kanja-doui-hairyo-20261202.html">診察音声を録るとき患者さんへ何を説明すればいい？同意と配慮の進め方</a></li></ul></aside>
+<aside class="cta"><a href="https://mjs.main.jp/karustep-LP/?entry=article_end&article=onsei-data-security-20270102">カルステップについて詳しく見る</a></aside>
+</main><footer><a href="/karustep-LP/articles/">記事一覧へ</a></footer></body></html>
