@@ -467,7 +467,7 @@
     ],
     "description": "AI カルテの導入前に確認したい診察音声データの扱い方とセキュリティの要点を、院長向けにわかりやすく解説します。処理する場所、送信先、暗号化、AIの学習への利用、3省2ガイドライン、契約先の見方と、カルステップでの扱いを紹介します。",
     "publish_date": "2027-01-02",
-    "gbp_posted": false,
+    "gbp_posted": true,
     "source_refs": [],
     "status": "published"
   },
